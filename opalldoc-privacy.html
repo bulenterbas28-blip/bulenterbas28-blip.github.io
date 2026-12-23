@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpAlldoc – Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-hover: #0d9488;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: #0f172a;
+    }
+    .meta {
+      margin: 6px 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .lang-btn {
+      background: #fff;
+      color: var(--muted);
+      border: none;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    h2 {
+      font-size: 1.15rem;
+      color: #0f172a;
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    p, li {
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: #f1f5f9;
+      color: #334155;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .hidden { display: none; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 24px 20px; }
+      h1 { font-size: 1.45rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div>
+          <h1 id="page-title">OpAlldoc Gizlilik Politikası</h1>
+          <p class="meta" id="page-meta">Son Güncelleme: 23 Aralık 2026</p>
+        </div>
+        <div class="lang-toggle" role="tablist" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btn-tr" onclick="setLang('tr')">TR</button>
+          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+      </header>
+
+      <!-- TURKISH -->
+      <section id="content-tr">
+        <p>
+          <strong>OpAlldoc</strong> (<span class="badge">com.aistudio.folyodocs.qvrmzt</span>), Bülent Erbaş tarafından geliştirilen, kullanıcıların belge ve dosyalarını cihazlarında çevrimdışı olarak görüntülemesini ve düzenlemesini sağlayan bir mobil uygulamadır. Bu Gizlilik Politikası, uygulamayı kullandığınızda verilerinizin nasıl işlendiğini açıklamaktadır.
+        </p>
+
+        <h2>1. Toplanan Veriler ve Dosya İşleme (Çevrimdışı Mimari)</h2>
+        <p>
+          OpAlldoc, belgelerinizi (<span class="badge">.docx</span>, <span class="badge">.doc</span>, <span class="badge">.xlsx</span>, <span class="badge">.xlsm</span>, <span class="badge">.pptx</span>, <span class="badge">.pdf</span>, <span class="badge">.epub</span>, <span class="badge">.xml</span>, arşiv dosyaları vb.) doğrudan <strong>cihazınız üzerinde yerel olarak</strong> (LibreOfficeKit motoru aracılığıyla) işler.
+        </p>
+        <ul>
+          <li><strong>Belgeleriniz ve İçerikleriniz:</strong> Açtığınız, görüntülediğiniz veya düzenlediğiniz hiçbir dosya geliştiricinin sunucularına yüklenmez, kopyalanmaz, depolanmaz veya üçüncü taraflarla paylaşılmaz.</li>
+          <li><strong>Kişisel Veriler:</strong> Uygulama, kullanım için hesap oluşturma, ad, soyad, telefon numarası veya konum bilgisi talep etmez ve toplamaz.</li>
+        </ul>
+
+        <h2>2. Üçüncü Taraf Hizmetleri ve Reklamlar</h2>
+        <p>
+          Uygulamanın ücretsiz olarak sunulabilmesi ve performansının iyileştirilmesi amacıyla aşağıdaki üçüncü taraf hizmetleri kullanılmaktadır. Bu hizmetler, kendi gizlilik politikaları çerçevesinde anonimleştirilmiş cihaz ve kullanım verilerini (ör. Reklam Kimliği / Advertising ID, çökme raporları, temel etkileşim verileri) toplayabilir:
+        </p>
+        <ul>
+          <li><strong>Google AdMob:</strong> Uygulama içi reklamların (banner ve isteğe bağlı ödüllü reklamlar) gösterilmesi için kullanılır. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a>)</li>
+          <li><strong>Firebase (Google):</strong> Uygulama yapılandırması (Remote Config), hata takibi ve kararlılık iyileştirmeleri için kullanılır. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Gizlilik ve Güvenlik</a>)</li>
+        </ul>
+
+        <h2>3. Cihaz İzinleri</h2>
+        <p>OpAlldoc yalnızca temel işlevlerini yerine getirmek için gerekli olan asgari izinleri talep eder:</p>
+        <ul>
+          <li><strong>Dosya/Depolama Erişimi:</strong> Yalnızca cihazınızdan seçtiğiniz belgeleri açmak, düzenlemek ve kaydetmek amacıyla kullanılır.</li>
+          <li><strong>İnternet Erişimi:</strong> Yalnızca Google AdMob reklamlarının yüklenmesi ve Firebase yapılandırmalarının güncellenmesi için kullanılır. Belge görüntüleme ve düzenleme işlemleri internet bağlantısı gerektirmez.</li>
+        </ul>
+
+        <h2>4. Veri Güvenliği</h2>
+        <p>
+          Belgeleriniz cihazınızda kaldığından, verilerinizin güvenliği cihazınızın işletim sistemi ve kilit mekanizmaları tarafından korunur. Geliştirici olarak kullanıcı belgelerine herhangi bir erişimimiz bulunmamaktadır.
+        </p>
+
+        <h2>5. Çocukların Gizliliği</h2>
+        <p>
+          OpAlldoc, 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.
+        </p>
+
+        <h2>6. Değişiklikler</h2>
+        <p>
+          Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncellemeler bu sayfada yayınlandığı tarihten itibaren geçerli olur.
+        </p>
+
+        <h2>7. İletişim</h2>
+        <p>Gizlilik politikası veya uygulama hakkında sorularınız için bizimle iletişime geçebilirsiniz:</p>
+        <ul>
+          <li><strong>Geliştirici:</strong> Bülent Erbaş</li>
+          <li><strong>E-posta:</strong> <a href="mailto:android.apk.depom@gmail.com">android.apk.depom@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <!-- ENGLISH -->
+      <section id="content-en" class="hidden">
+        <p>
+          <strong>OpAlldoc</strong> (<span class="badge">com.aistudio.folyodocs.qvrmzt</span>) is a mobile document viewer and editor developed by Bülent Erbaş. This Privacy Policy explains how information is handled when you use the application.
+        </p>
+
+        <h2>1. Data Collection &amp; Local File Processing</h2>
+        <p>
+          OpAlldoc is built with an offline-first architecture powered locally on your device (via LibreOfficeKit).
+        </p>
+        <ul>
+          <li><strong>Your Documents:</strong> Files you open, view, or edit (including <span class="badge">.docx</span>, <span class="badge">.doc</span>, <span class="badge">.xlsx</span>, <span class="badge">.xlsm</span>, <span class="badge">.pptx</span>, <span class="badge">.pdf</span>, <span class="badge">.epub</span>, <span class="badge">.xml</span>, and archive formats) are processed <strong>locally on your device</strong>. They are never uploaded to, stored on, or transmitted to developer servers.</li>
+          <li><strong>Personal Information:</strong> OpAlldoc does not require account registration and does not directly collect your name, address, phone number, or precise location.</li>
+        </ul>
+
+        <h2>2. Third-Party Services &amp; Advertising</h2>
+        <p>
+          To keep the app free and maintain reliability, OpAlldoc integrates the following third-party services, which may collect anonymous identifiers (such as Advertising ID, crash logs, and diagnostic data) under their own privacy policies:
+        </p>
+        <ul>
+          <li><strong>Google AdMob:</strong> Used to serve advertisements (including banner and optional rewarded ads). (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>)</li>
+          <li><strong>Firebase (Google):</strong> Used for app configuration (Remote Config), diagnostics, and stability improvements. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>)</li>
+        </ul>
+
+        <h2>3. Permissions</h2>
+        <ul>
+          <li><strong>Storage / File Access:</strong> Used strictly to open, view, edit, and save documents selected by you on your device.</li>
+          <li><strong>Internet Access:</strong> Used strictly to load Google AdMob ads and fetch Firebase Remote Config updates. Document viewing and editing work completely offline.</li>
+        </ul>
+
+        <h2>4. Data Security</h2>
+        <p>
+          Because your documents remain strictly on your device, their security is managed by your device's operating system. The developer has no access to your files or document contents.
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          OpAlldoc is not directed to children under the age of 13 and does not knowingly collect personal information from children.
+        </p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          This Privacy Policy may be updated from time to time. Any changes will be posted on this page with an updated effective date.
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact:</p>
+        <ul>
+          <li><strong>Developer:</strong> Bülent Erbaş</li>
+          <li><strong>Email:</strong> <a href="mailto:android.apk.depom@gmail.com">android.apk.depom@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <footer>
+        &copy; 2026 OpAlldoc &middot; Bülent Erbaş
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isTr = lang === 'tr';
+      document.documentElement.lang = lang;
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('page-title').textContent = isTr
+        ? 'OpAlldoc Gizlilik Politikası'
+        : 'OpAlldoc Privacy Policy';
+      document.getElementById('page-meta').textContent = isTr
+        ? 'Son Güncelleme: 23 Aralık 2026'
+        : 'Last Updated: December 23, 2026';
+    }
+  </script>
+</body>
+</html>
